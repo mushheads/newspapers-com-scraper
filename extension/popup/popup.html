@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OCR Capture</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <main>
+    <h1>Newspapers.com OCR</h1>
+    <button id="capture">Capture current page</button>
+    <p id="status" role="status"></p>
+    <form id="review" hidden>
+      <label>Newspaper title<input id="newspaperTitle"></label>
+      <label>Publication date<input id="publicationDate"></label>
+      <label>Page number<input id="pageNumber"></label>
+      <label>Article title<input id="articleTitle"></label>
+      <label>Location<input id="location"></label>
+      <label>Notes<textarea id="notes"></textarea></label>
+      <label>OCR text<textarea id="ocrText" rows="12" required></textarea></label>
+      <button type="submit">Save locally</button>
+      <button type="button" id="json">Export JSON</button>
+      <button type="button" id="markdown">Export Markdown</button>
+    </form>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
