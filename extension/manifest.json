@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Newspapers.com OCR Capture",
+  "version": "0.1.0",
+  "description": "Capture visible Newspapers.com OCR and metadata for local research.",
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "host_permissions": ["https://www.newspapers.com/*"],
+  "action": {
+    "default_title": "Capture visible OCR",
+    "default_popup": "popup/popup.html"
+  },
+  "background": { "service_worker": "background.js" },
+  "commands": {
+    "capture-ocr": {
+      "suggested_key": { "default": "Ctrl+Shift+Y", "mac": "MacCtrl+Shift+Y" },
+      "description": "Capture visible Newspapers.com OCR"
+    }
+  }
+}
